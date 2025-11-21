@@ -1,0 +1,32 @@
+# ==========================
+# 🚫 DO NOT UPLOAD THESE
+# ==========================
+
+# NASA dataset (optional to upload — we ignore it)
+data/
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache directories/files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS system files (Mac/Windows junk)
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Logs & dumps
+*.log
+
+# Build artifacts (optional future)
+dist/
+build/
